@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaining Selectors</title>
+    <style>
+        .avatar.proportioned{
+           width: 300px;
+           height: auto; 
+        }
+        .avatar.distorted{
+            width: 200px;
+            height: 400px;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <div class="proportioned">
+            <img class="avatar proportioned" src="https://images.pexels.com/photos/28769615/pexels-photo-28769615.jpeg">
+            <img class="avatar distorted" src="https://images.pexels.com/photos/5067100/pexels-photo-5067100.jpeg" >
+        </div>
+        <div>
+            <img class="avatar proportioned" src="https://images.pexels.com/photos/5067100/pexels-photo-5067100.jpeg" >
+            <img class="avatar proportioned" src="https://images.pexels.com/photos/28769615/pexels-photo-28769615.jpeg">
+
+        </div>
+    </div>
+
+</body>
+</html>
